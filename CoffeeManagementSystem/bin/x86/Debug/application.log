@@ -1,0 +1,511 @@
+[2025-11-07 16:43:17.295] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-07 16:43:17.295] [DEBUG] Đã tạo ID đơn hàng mới: DH20251107164317295.
+[2025-11-07 16:43:17.295] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251107164317295, Nhân viên: Trần Thị B (NV002).
+[2025-11-07 16:43:17.295] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 2.
+[2025-11-07 16:43:17.341] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-07 16:43:17.374] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251107164317295.
+[2025-11-07 16:43:17.382] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-07 16:43:17.386] [DEBUG] Truy xuất ngày lập hóa đơn: 11/7/2025.
+[2025-11-07 16:43:17.389] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-07 16:43:17.389] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 2.
+[2025-11-07 16:43:17.389] [DEBUG] Đã tải 2 chi tiết đơn hàng vào ListView.
+[2025-11-07 16:43:17.389] [DEBUG] Đã tính tổng tiền hóa đơn: 70,000.
+[2025-11-07 16:43:17.389] [DEBUG] Tổng tiền hiển thị trên UI: 70,000
+[2025-11-07 16:43:17.397] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-07 16:43:41.181] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-07 16:43:41.183] [DEBUG] Đã tạo ID đơn hàng mới: DH20251107164341181.
+[2025-11-07 16:43:41.183] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251107164341181, Nhân viên: Trần Thị B (NV002).
+[2025-11-07 16:43:41.183] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 2.
+[2025-11-07 16:43:41.191] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-07 16:43:41.193] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251107164341181.
+[2025-11-07 16:43:41.193] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-07 16:43:41.193] [DEBUG] Truy xuất ngày lập hóa đơn: 11/7/2025.
+[2025-11-07 16:43:41.209] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-07 16:43:41.209] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 2.
+[2025-11-07 16:43:41.209] [DEBUG] Đã tải 2 chi tiết đơn hàng vào ListView.
+[2025-11-07 16:43:41.209] [DEBUG] Đã tính tổng tiền hóa đơn: 109,000.
+[2025-11-07 16:43:41.209] [DEBUG] Tổng tiền hiển thị trên UI: 109,000
+[2025-11-07 16:43:41.209] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-07 16:43:50.344] [INFO] Người dùng nhấn nút 'Thanh toán'.
+[2025-11-07 16:43:51.954] [INFO] Người dùng hủy thanh toán.
+[2025-11-07 17:42:15.737] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-07 17:42:15.752] [DEBUG] Đã tạo ID đơn hàng mới: DH20251107174215750.
+[2025-11-07 17:42:15.752] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251107174215750, Nhân viên: Trần Thị B (NV002).
+[2025-11-07 17:42:15.755] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 1.
+[2025-11-07 17:42:15.818] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-07 17:42:15.887] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251107174215750.
+[2025-11-07 17:42:15.889] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-07 17:42:15.890] [DEBUG] Truy xuất ngày lập hóa đơn: 11/7/2025.
+[2025-11-07 17:42:15.895] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-07 17:42:15.897] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 1.
+[2025-11-07 17:42:15.902] [DEBUG] Đã tải 1 chi tiết đơn hàng vào ListView.
+[2025-11-07 17:42:15.902] [DEBUG] Đã tính tổng tiền hóa đơn: 32,000.
+[2025-11-07 17:42:15.902] [DEBUG] Tổng tiền hiển thị trên UI: 32,000
+[2025-11-07 17:42:15.902] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-07 17:42:22.314] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-07 17:42:22.316] [DEBUG] Đã tạo ID đơn hàng mới: DH20251107174222316.
+[2025-11-07 17:42:22.317] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251107174222316, Nhân viên: Trần Thị B (NV002).
+[2025-11-07 17:42:22.318] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 1.
+[2025-11-07 17:42:22.328] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-07 17:42:22.347] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251107174222316.
+[2025-11-07 17:42:22.349] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-07 17:42:22.353] [DEBUG] Truy xuất ngày lập hóa đơn: 11/7/2025.
+[2025-11-07 17:42:22.357] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-07 17:42:22.363] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 1.
+[2025-11-07 17:42:22.365] [DEBUG] Đã tải 1 chi tiết đơn hàng vào ListView.
+[2025-11-07 17:42:22.365] [DEBUG] Đã tính tổng tiền hóa đơn: 32,000.
+[2025-11-07 17:42:22.367] [DEBUG] Tổng tiền hiển thị trên UI: 32,000
+[2025-11-07 17:42:22.369] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-07 17:42:33.139] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-07 17:42:33.142] [DEBUG] Đã tạo ID đơn hàng mới: DH20251107174233142.
+[2025-11-07 17:42:33.145] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251107174233142, Nhân viên: Trần Thị B (NV002).
+[2025-11-07 17:42:33.147] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 1.
+[2025-11-07 17:42:33.171] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-07 17:42:33.210] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251107174233142.
+[2025-11-07 17:42:33.214] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-07 17:42:33.219] [DEBUG] Truy xuất ngày lập hóa đơn: 11/7/2025.
+[2025-11-07 17:42:33.224] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-07 17:42:33.225] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 1.
+[2025-11-07 17:42:33.227] [DEBUG] Đã tải 1 chi tiết đơn hàng vào ListView.
+[2025-11-07 17:42:33.230] [DEBUG] Đã tính tổng tiền hóa đơn: 225,000.
+[2025-11-07 17:42:33.230] [DEBUG] Tổng tiền hiển thị trên UI: 225,000
+[2025-11-07 17:42:33.232] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-07 18:09:31.994] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-07 18:09:32.008] [DEBUG] Đã tạo ID đơn hàng mới: DH20251107180932008.
+[2025-11-07 18:09:32.014] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251107180932008, Nhân viên: Lê Văn C (NV003).
+[2025-11-07 18:09:32.014] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 1.
+[2025-11-07 18:09:32.115] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-07 18:09:32.200] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251107180932008.
+[2025-11-07 18:09:32.214] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Lê Văn C.
+[2025-11-07 18:09:32.223] [DEBUG] Truy xuất ngày lập hóa đơn: 11/7/2025.
+[2025-11-07 18:09:32.226] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-07 18:09:32.233] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 1.
+[2025-11-07 18:09:32.238] [DEBUG] Đã tải 1 chi tiết đơn hàng vào ListView.
+[2025-11-07 18:09:32.240] [DEBUG] Đã tính tổng tiền hóa đơn: 32,000.
+[2025-11-07 18:09:32.242] [DEBUG] Tổng tiền hiển thị trên UI: 32,000
+[2025-11-07 18:09:32.247] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-07 20:42:58.123] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-07 20:42:58.146] [DEBUG] Đã tạo ID đơn hàng mới: DH20251107204258146.
+[2025-11-07 20:42:58.148] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251107204258146, Nhân viên: Trần Thị B (NV002).
+[2025-11-07 20:42:58.151] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 1.
+[2025-11-07 20:42:58.342] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-07 20:42:58.510] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251107204258146.
+[2025-11-07 20:42:58.516] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-07 20:42:58.520] [DEBUG] Truy xuất ngày lập hóa đơn: 11/7/2025.
+[2025-11-07 20:42:58.528] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-07 20:42:58.536] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 1.
+[2025-11-07 20:42:58.547] [DEBUG] Đã tải 1 chi tiết đơn hàng vào ListView.
+[2025-11-07 20:42:58.557] [DEBUG] Đã tính tổng tiền hóa đơn: 45,000.
+[2025-11-07 20:42:58.563] [DEBUG] Tổng tiền hiển thị trên UI: 45,000
+[2025-11-07 20:42:58.567] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-07 20:43:20.490] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-07 20:43:20.504] [DEBUG] Đã tạo ID đơn hàng mới: DH20251107204320504.
+[2025-11-07 20:43:20.505] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251107204320504, Nhân viên: Trần Thị B (NV002).
+[2025-11-07 20:43:20.506] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 1.
+[2025-11-07 20:43:20.642] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-07 20:43:20.727] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251107204320504.
+[2025-11-07 20:43:20.730] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-07 20:43:20.733] [DEBUG] Truy xuất ngày lập hóa đơn: 11/7/2025.
+[2025-11-07 20:43:20.740] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-07 20:43:20.742] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 1.
+[2025-11-07 20:43:20.745] [DEBUG] Đã tải 1 chi tiết đơn hàng vào ListView.
+[2025-11-07 20:43:20.748] [DEBUG] Đã tính tổng tiền hóa đơn: 45,000.
+[2025-11-07 20:43:20.750] [DEBUG] Tổng tiền hiển thị trên UI: 45,000
+[2025-11-07 20:43:20.752] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-18 13:39:14.499] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-18 13:39:14.507] [DEBUG] Đã tạo ID đơn hàng mới: DH20251118133914507.
+[2025-11-18 13:39:14.509] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251118133914507, Nhân viên: Phạm Thị D (NV004).
+[2025-11-18 13:39:14.510] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 2.
+[2025-11-18 13:39:14.558] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-18 13:39:14.603] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251118133914507.
+[2025-11-18 13:39:14.606] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Phạm Thị D.
+[2025-11-18 13:39:14.608] [DEBUG] Truy xuất ngày lập hóa đơn: 11/18/2025.
+[2025-11-18 13:39:14.613] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-18 13:39:14.615] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 2.
+[2025-11-18 13:39:14.616] [DEBUG] Đã tải 2 chi tiết đơn hàng vào ListView.
+[2025-11-18 13:39:14.633] [DEBUG] Đã tính tổng tiền hóa đơn: 97,000.
+[2025-11-18 13:39:14.637] [DEBUG] Tổng tiền hiển thị trên UI: 97,000
+[2025-11-18 13:39:14.639] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-18 13:39:37.312] [DEBUG] txtKhachHangName_Leave được kích hoạt với tên: 'Khánh Huyền'
+[2025-11-18 13:39:37.325] [INFO] Bắt đầu tìm kiếm khách hàng với tên: 'Khánh Huyền'.
+[2025-11-18 13:39:37.341] [INFO] Không tìm thấy khách hàng với tên: 'Khánh Huyền'.
+[2025-11-18 13:39:37.341] [INFO] Khách hàng 'Khánh Huyền' không tồn tại. Hỏi người dùng có muốn thêm mới.
+[2025-11-18 13:39:42.735] [INFO] Người dùng muốn thêm mới khách hàng: Khánh Huyền.
+[2025-11-18 13:39:42.739] [INFO] Bắt đầu thêm khách hàng mới: 'Khánh Huyền'.
+[2025-11-18 13:39:42.743] [DEBUG] Đã tạo ID khách hàng mới: KH20251118133942741.
+[2025-11-18 13:39:42.783] [INFO] Đã thêm mới khách hàng thành công: 'Khánh Huyền' (Mã: KH20251118133942741).
+[2025-11-18 13:39:43.696] [INFO] Đã thêm mới khách hàng 'Khánh Huyền'.
+[2025-11-18 13:39:43.699] [DEBUG] txtKhachHangName_Leave được kích hoạt với tên: 'Khánh Huyền'
+[2025-11-18 13:39:43.699] [INFO] Bắt đầu tìm kiếm khách hàng với tên: 'Khánh Huyền'.
+[2025-11-18 13:39:43.702] [INFO] Đã tìm thấy khách hàng: 'Khánh Huyền' (Mã: KH20251118133942741).
+[2025-11-18 13:39:44.903] [INFO] Đã tìm thấy và chọn khách hàng 'Khánh Huyền' (Mã: KH20251118133942741).
+[2025-11-18 13:39:46.206] [INFO] Người dùng nhấn nút 'Thanh toán'.
+[2025-11-18 13:39:47.474] [INFO] Người dùng xác nhận thanh toán.
+[2025-11-18 13:39:47.496] [INFO] Bắt đầu ProcessPayment cho khách hàng: 'Khánh Huyền', Hình thức TT: Tiền mặt
+[2025-11-18 13:39:47.503] [DEBUG] Đã tính tổng tiền hóa đơn: 97,000.
+[2025-11-18 13:39:47.504] [INFO] Đã tìm thấy khách hàng: Khánh Huyền (Mã: KH20251118133942741).
+[2025-11-18 13:39:47.507] [DEBUG] Đã tạo ID thanh toán mới: TT20251118133947507.
+[2025-11-18 13:39:47.508] [DEBUG] Đang thêm đơn hàng vào CSDL: Mã='DH20251118133914507', NV='NV004', KH='KH20251118133942741', Tổng=97,000.
+[2025-11-18 13:39:47.519] [INFO] Đã thêm đơn hàng thành công: Mã='DH20251118133914507'.
+[2025-11-18 13:39:47.524] [DEBUG] Đang thêm chi tiết đơn hàng: HD='DH20251118133914507', Đồ uống='DU002', SL=1, TT=45,000.
+[2025-11-18 13:39:47.524] [DEBUG] Đang thêm chi tiết đơn hàng: HD='DH20251118133914507', Đồ uống='DU007', SL=1, TT=52,000.
+[2025-11-18 13:39:47.526] [INFO] Đã thêm 2 chi tiết đơn hàng cho đơn hàng 'DH20251118133914507'.
+[2025-11-18 13:39:47.526] [DEBUG] Đang thêm thông tin thanh toán: Mã='TT20251118133947507', ĐH='DH20251118133914507', HTTT='Tiền mặt', ST=97,000, NVThu='NV004', Ghi chú=''.
+[2025-11-18 13:39:47.526] [INFO] Bắt đầu thêm thanh toán cho đơn hàng: DH20251118133914507
+[2025-11-18 13:39:47.541] [INFO] Đã thêm thanh toán thành công với mã: TT20251118133947507
+[2025-11-18 13:39:47.541] [INFO] Đã thêm thông tin thanh toán thành công: Mã='TT20251118133947507'.
+[2025-11-18 13:39:47.543] [DEBUG] Đang cập nhật khách hàng trong transaction: Mã='KH20251118133942741', Tên='Khánh Huyền', Điểm mới=97.
+[2025-11-18 13:39:47.543] [INFO] Đã cập nhật khách hàng 'Khánh Huyền' (Mã: KH20251118133942741) trong transaction thành công.
+[2025-11-18 13:39:47.543] [INFO] Đã cập nhật điểm tích lũy cho khách hàng 'Khánh Huyền' (Mã: KH20251118133942741): Thêm 97 điểm, Tổng hiện tại: 97.
+[2025-11-18 13:39:47.555] [INFO] Giao dịch thanh toán cho đơn hàng 'DH20251118133914507' đã được COMMIT thành công.
+[2025-11-18 13:39:47.560] [DEBUG] Đã đóng kết nối CSDL sau giao dịch.
+[2025-11-18 13:39:48.752] [INFO] Thanh toán hoàn tất thành công cho hóa đơn: DH20251118133914507
+[2025-11-18 13:39:51.608] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 2.
+[2025-11-18 13:40:56.972] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-18 13:40:56.987] [DEBUG] Đã tạo ID đơn hàng mới: DH20251118134056987.
+[2025-11-18 13:40:56.995] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251118134056987, Nhân viên: Phạm Thị D (NV004).
+[2025-11-18 13:40:56.996] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 1.
+[2025-11-18 13:40:57.116] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-18 13:40:57.373] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251118134056987.
+[2025-11-18 13:40:57.378] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Phạm Thị D.
+[2025-11-18 13:40:57.382] [DEBUG] Truy xuất ngày lập hóa đơn: 11/18/2025.
+[2025-11-18 13:40:57.386] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-18 13:40:57.387] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 1.
+[2025-11-18 13:40:57.391] [DEBUG] Đã tải 1 chi tiết đơn hàng vào ListView.
+[2025-11-18 13:40:57.396] [DEBUG] Đã tính tổng tiền hóa đơn: 42,000.
+[2025-11-18 13:40:57.399] [DEBUG] Tổng tiền hiển thị trên UI: 42,000
+[2025-11-18 13:40:57.403] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-18 13:43:34.396] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-18 13:43:34.396] [DEBUG] Đã tạo ID đơn hàng mới: DH20251118134334396.
+[2025-11-18 13:43:34.396] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251118134334396, Nhân viên: Hoàng Văn E (NV005).
+[2025-11-18 13:43:34.396] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 2.
+[2025-11-18 13:43:34.423] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-18 13:43:34.456] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251118134334396.
+[2025-11-18 13:43:34.456] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Hoàng Văn E.
+[2025-11-18 13:43:34.456] [DEBUG] Truy xuất ngày lập hóa đơn: 11/18/2025.
+[2025-11-18 13:43:34.456] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-18 13:43:34.456] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 2.
+[2025-11-18 13:43:34.456] [DEBUG] Đã tải 2 chi tiết đơn hàng vào ListView.
+[2025-11-18 13:43:34.476] [DEBUG] Đã tính tổng tiền hóa đơn: 85,000.
+[2025-11-18 13:43:34.476] [DEBUG] Tổng tiền hiển thị trên UI: 85,000
+[2025-11-18 13:43:34.482] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-18 13:43:42.613] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-18 13:43:42.621] [DEBUG] Đã tạo ID đơn hàng mới: DH20251118134342621.
+[2025-11-18 13:43:42.621] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251118134342621, Nhân viên: Hoàng Văn E (NV005).
+[2025-11-18 13:43:42.622] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 2.
+[2025-11-18 13:43:42.633] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-18 13:43:42.656] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251118134342621.
+[2025-11-18 13:43:42.659] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Hoàng Văn E.
+[2025-11-18 13:43:42.660] [DEBUG] Truy xuất ngày lập hóa đơn: 11/18/2025.
+[2025-11-18 13:43:42.663] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-18 13:43:42.664] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 2.
+[2025-11-18 13:43:42.666] [DEBUG] Đã tải 2 chi tiết đơn hàng vào ListView.
+[2025-11-18 13:43:42.666] [DEBUG] Đã tính tổng tiền hóa đơn: 85,000.
+[2025-11-18 13:43:42.666] [DEBUG] Tổng tiền hiển thị trên UI: 85,000
+[2025-11-18 13:43:42.670] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-18 13:56:01.358] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-18 13:56:01.374] [DEBUG] Đã tạo ID đơn hàng mới: DH20251118135601374.
+[2025-11-18 13:56:01.374] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251118135601374, Nhân viên: Hoàng Văn E (NV005).
+[2025-11-18 13:56:01.378] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 2.
+[2025-11-18 13:56:01.415] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-18 13:56:01.449] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251118135601374.
+[2025-11-18 13:56:01.452] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Hoàng Văn E.
+[2025-11-18 13:56:01.456] [DEBUG] Truy xuất ngày lập hóa đơn: 11/18/2025.
+[2025-11-18 13:56:01.458] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-18 13:56:01.461] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 2.
+[2025-11-18 13:56:01.463] [DEBUG] Đã tải 2 chi tiết đơn hàng vào ListView.
+[2025-11-18 13:56:01.469] [DEBUG] Đã tính tổng tiền hóa đơn: 85,000.
+[2025-11-18 13:56:01.469] [DEBUG] Tổng tiền hiển thị trên UI: 85,000
+[2025-11-18 13:56:01.478] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-18 13:56:16.421] [DEBUG] txtKhachHangName_Leave được kích hoạt với tên: 'Trịnh Khánh Huyền'
+[2025-11-18 13:56:16.425] [INFO] Bắt đầu tìm kiếm khách hàng với tên: 'Trịnh Khánh Huyền'.
+[2025-11-18 13:56:16.443] [INFO] Không tìm thấy khách hàng với tên: 'Trịnh Khánh Huyền'.
+[2025-11-18 13:56:16.444] [INFO] Khách hàng 'Trịnh Khánh Huyền' không tồn tại. Hỏi người dùng có muốn thêm mới.
+[2025-11-18 13:56:17.683] [INFO] Người dùng muốn thêm mới khách hàng: Trịnh Khánh Huyền.
+[2025-11-18 13:56:17.685] [INFO] Bắt đầu thêm khách hàng mới: 'Trịnh Khánh Huyền'.
+[2025-11-18 13:56:17.686] [DEBUG] Đã tạo ID khách hàng mới: KH20251118135617686.
+[2025-11-18 13:56:17.700] [INFO] Đã thêm mới khách hàng thành công: 'Trịnh Khánh Huyền' (Mã: KH20251118135617686).
+[2025-11-18 13:56:18.496] [INFO] Đã thêm mới khách hàng 'Trịnh Khánh Huyền'.
+[2025-11-18 13:56:18.498] [DEBUG] txtKhachHangName_Leave được kích hoạt với tên: 'Trịnh Khánh Huyền'
+[2025-11-18 13:56:18.499] [INFO] Bắt đầu tìm kiếm khách hàng với tên: 'Trịnh Khánh Huyền'.
+[2025-11-18 13:56:18.502] [INFO] Đã tìm thấy khách hàng: 'Trịnh Khánh Huyền' (Mã: KH20251118135617686).
+[2025-11-18 13:56:19.433] [INFO] Đã tìm thấy và chọn khách hàng 'Trịnh Khánh Huyền' (Mã: KH20251118135617686).
+[2025-11-18 13:56:20.394] [INFO] Người dùng nhấn nút 'Thanh toán'.
+[2025-11-18 13:56:21.352] [INFO] Người dùng xác nhận thanh toán.
+[2025-11-18 13:56:21.356] [INFO] Bắt đầu ProcessPayment cho khách hàng: 'Trịnh Khánh Huyền', Hình thức TT: Tiền mặt
+[2025-11-18 13:56:21.363] [DEBUG] Đã tính tổng tiền hóa đơn: 85,000.
+[2025-11-18 13:56:21.364] [INFO] Đã tìm thấy khách hàng: Trịnh Khánh Huyền (Mã: KH20251118135617686).
+[2025-11-18 13:56:21.368] [DEBUG] Đã tạo ID thanh toán mới: TT20251118135621368.
+[2025-11-18 13:56:21.376] [DEBUG] Đang thêm đơn hàng vào CSDL: Mã='DH20251118135601374', NV='NV005', KH='KH20251118135617686', Tổng=85,000.
+[2025-11-18 13:56:21.392] [INFO] Đã thêm đơn hàng thành công: Mã='DH20251118135601374'.
+[2025-11-18 13:56:21.394] [DEBUG] Đang thêm chi tiết đơn hàng: HD='DH20251118135601374', Đồ uống='DU002', SL=1, TT=45,000.
+[2025-11-18 13:56:21.400] [DEBUG] Đang thêm chi tiết đơn hàng: HD='DH20251118135601374', Đồ uống='DU003', SL=1, TT=40,000.
+[2025-11-18 13:56:21.405] [INFO] Đã thêm 2 chi tiết đơn hàng cho đơn hàng 'DH20251118135601374'.
+[2025-11-18 13:56:21.408] [DEBUG] Đang thêm thông tin thanh toán: Mã='TT20251118135621368', ĐH='DH20251118135601374', HTTT='Tiền mặt', ST=85,000, NVThu='NV005', Ghi chú=''.
+[2025-11-18 13:56:21.410] [INFO] Bắt đầu thêm thanh toán cho đơn hàng: DH20251118135601374
+[2025-11-18 13:56:21.420] [INFO] Đã thêm thanh toán thành công với mã: TT20251118135621368
+[2025-11-18 13:56:21.422] [INFO] Đã thêm thông tin thanh toán thành công: Mã='TT20251118135621368'.
+[2025-11-18 13:56:21.422] [DEBUG] Đang cập nhật khách hàng trong transaction: Mã='KH20251118135617686', Tên='Trịnh Khánh Huyền', Điểm mới=85.
+[2025-11-18 13:56:21.426] [INFO] Đã cập nhật khách hàng 'Trịnh Khánh Huyền' (Mã: KH20251118135617686) trong transaction thành công.
+[2025-11-18 13:56:21.426] [INFO] Đã cập nhật điểm tích lũy cho khách hàng 'Trịnh Khánh Huyền' (Mã: KH20251118135617686): Thêm 85 điểm, Tổng hiện tại: 85.
+[2025-11-18 13:56:21.435] [INFO] Giao dịch thanh toán cho đơn hàng 'DH20251118135601374' đã được COMMIT thành công.
+[2025-11-18 13:56:21.440] [DEBUG] Đã đóng kết nối CSDL sau giao dịch.
+[2025-11-18 13:56:22.689] [INFO] Thanh toán hoàn tất thành công cho hóa đơn: DH20251118135601374
+[2025-11-18 15:23:00.571] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-18 15:23:00.584] [DEBUG] Đã tạo ID đơn hàng mới: DH20251118152300584.
+[2025-11-18 15:23:00.586] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251118152300584, Nhân viên: Trần Thị B (NV002).
+[2025-11-18 15:23:00.588] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 3.
+[2025-11-18 15:23:00.647] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-18 15:23:00.698] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251118152300584.
+[2025-11-18 15:23:00.700] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-18 15:23:00.702] [DEBUG] Truy xuất ngày lập hóa đơn: 11/18/2025.
+[2025-11-18 15:23:00.705] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-18 15:23:00.711] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 3.
+[2025-11-18 15:23:00.715] [DEBUG] Đã tải 3 chi tiết đơn hàng vào ListView.
+[2025-11-18 15:23:00.734] [DEBUG] Đã tính tổng tiền hóa đơn: 127,000.
+[2025-11-18 15:23:00.736] [DEBUG] Tổng tiền hiển thị trên UI: 127,000
+[2025-11-18 15:23:00.738] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-18 15:23:11.011] [DEBUG] txtKhachHangName_Leave được kích hoạt với tên: 'Trịnh Khánh Huyền'
+[2025-11-18 15:23:11.017] [INFO] Bắt đầu tìm kiếm khách hàng với tên: 'Trịnh Khánh Huyền'.
+[2025-11-18 15:23:11.064] [INFO] Đã tìm thấy khách hàng: 'Trịnh Khánh Huyền' (Mã: KH20251118135617686).
+[2025-11-18 15:23:13.706] [INFO] Đã tìm thấy và chọn khách hàng 'Trịnh Khánh Huyền' (Mã: KH20251118135617686).
+[2025-11-18 15:23:13.710] [DEBUG] txtKhachHangName_Leave được kích hoạt với tên: 'Trịnh Khánh Huyền'
+[2025-11-18 15:23:13.713] [INFO] Bắt đầu tìm kiếm khách hàng với tên: 'Trịnh Khánh Huyền'.
+[2025-11-18 15:23:13.720] [INFO] Đã tìm thấy khách hàng: 'Trịnh Khánh Huyền' (Mã: KH20251118135617686).
+[2025-11-18 15:23:15.237] [INFO] Đã tìm thấy và chọn khách hàng 'Trịnh Khánh Huyền' (Mã: KH20251118135617686).
+[2025-11-18 15:23:16.832] [INFO] Người dùng nhấn nút 'Thanh toán'.
+[2025-11-18 15:23:22.411] [INFO] Người dùng xác nhận thanh toán.
+[2025-11-18 15:23:22.457] [INFO] Bắt đầu ProcessPayment cho khách hàng: 'Trịnh Khánh Huyền', Hình thức TT: Tiền mặt
+[2025-11-18 15:23:22.470] [DEBUG] Đã tính tổng tiền hóa đơn: 127,000.
+[2025-11-18 15:23:22.478] [INFO] Đã tìm thấy khách hàng: Trịnh Khánh Huyền (Mã: KH20251118135617686).
+[2025-11-18 15:23:22.483] [DEBUG] Đã tạo ID thanh toán mới: TT20251118152322483.
+[2025-11-18 15:23:22.512] [DEBUG] Đang thêm đơn hàng vào CSDL: Mã='DH20251118152300584', NV='NV002', KH='KH20251118135617686', Tổng=127,000.
+[2025-11-18 15:23:22.519] [INFO] Đã thêm đơn hàng thành công: Mã='DH20251118152300584'.
+[2025-11-18 15:23:22.528] [DEBUG] Đang thêm chi tiết đơn hàng: HD='DH20251118152300584', Đồ uống='DU002', SL=1, TT=45,000.
+[2025-11-18 15:23:22.532] [DEBUG] Đang thêm chi tiết đơn hàng: HD='DH20251118152300584', Đồ uống='DU007', SL=1, TT=52,000.
+[2025-11-18 15:23:22.535] [DEBUG] Đang thêm chi tiết đơn hàng: HD='DH20251118152300584', Đồ uống='DU010', SL=1, TT=30,000.
+[2025-11-18 15:23:22.537] [INFO] Đã thêm 3 chi tiết đơn hàng cho đơn hàng 'DH20251118152300584'.
+[2025-11-18 15:23:22.539] [DEBUG] Đang thêm thông tin thanh toán: Mã='TT20251118152322483', ĐH='DH20251118152300584', HTTT='Tiền mặt', ST=127,000, NVThu='NV002', Ghi chú=''.
+[2025-11-18 15:23:22.545] [INFO] Bắt đầu thêm thanh toán cho đơn hàng: DH20251118152300584
+[2025-11-18 15:23:22.559] [INFO] Đã thêm thanh toán thành công với mã: TT20251118152322483
+[2025-11-18 15:23:22.559] [INFO] Đã thêm thông tin thanh toán thành công: Mã='TT20251118152322483'.
+[2025-11-18 15:23:22.566] [DEBUG] Đang cập nhật khách hàng trong transaction: Mã='KH20251118135617686', Tên='Trịnh Khánh Huyền', Điểm mới=212.
+[2025-11-18 15:23:22.568] [INFO] Đã cập nhật khách hàng 'Trịnh Khánh Huyền' (Mã: KH20251118135617686) trong transaction thành công.
+[2025-11-18 15:23:22.568] [INFO] Đã cập nhật điểm tích lũy cho khách hàng 'Trịnh Khánh Huyền' (Mã: KH20251118135617686): Thêm 127 điểm, Tổng hiện tại: 212.
+[2025-11-18 15:23:22.618] [INFO] Giao dịch thanh toán cho đơn hàng 'DH20251118152300584' đã được COMMIT thành công.
+[2025-11-18 15:23:22.620] [DEBUG] Đã đóng kết nối CSDL sau giao dịch.
+[2025-11-18 15:23:24.026] [INFO] Thanh toán hoàn tất thành công cho hóa đơn: DH20251118152300584
+[2025-11-18 15:34:25.757] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-18 15:34:25.774] [DEBUG] Đã tạo ID đơn hàng mới: DH20251118153425774.
+[2025-11-18 15:34:25.774] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251118153425774, Nhân viên: Trần Thị B (NV002).
+[2025-11-18 15:34:25.774] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 2.
+[2025-11-18 15:34:25.821] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-18 15:34:25.872] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251118153425774.
+[2025-11-18 15:34:25.878] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-18 15:34:25.880] [DEBUG] Truy xuất ngày lập hóa đơn: 11/18/2025.
+[2025-11-18 15:34:25.880] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-18 15:34:25.883] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 2.
+[2025-11-18 15:34:25.886] [DEBUG] Đã tải 2 chi tiết đơn hàng vào ListView.
+[2025-11-18 15:34:25.890] [DEBUG] Đã tính tổng tiền hóa đơn: 62,000.
+[2025-11-18 15:34:25.895] [DEBUG] Tổng tiền hiển thị trên UI: 62,000
+[2025-11-18 15:34:25.897] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-18 16:51:16.816] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-18 16:51:16.836] [DEBUG] Đã tạo ID đơn hàng mới: DH20251118165116834.
+[2025-11-18 16:51:16.840] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251118165116834, Nhân viên: Trần Thị B (NV002).
+[2025-11-18 16:51:16.844] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 2.
+[2025-11-18 16:51:16.960] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-18 16:51:17.037] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251118165116834.
+[2025-11-18 16:51:17.041] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-18 16:51:17.043] [DEBUG] Truy xuất ngày lập hóa đơn: 11/18/2025.
+[2025-11-18 16:51:17.049] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-18 16:51:17.053] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 2.
+[2025-11-18 16:51:17.059] [DEBUG] Đã tải 2 chi tiết đơn hàng vào ListView.
+[2025-11-18 16:51:17.086] [DEBUG] Đã tính tổng tiền hóa đơn: 85,000.
+[2025-11-18 16:51:17.090] [DEBUG] Tổng tiền hiển thị trên UI: 85,000
+[2025-11-18 16:51:17.092] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-19 19:06:10.927] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-19 19:06:10.944] [DEBUG] Đã tạo ID đơn hàng mới: DH20251119190610944.
+[2025-11-19 19:06:10.948] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251119190610944, Nhân viên: Trần Thị B (NV002).
+[2025-11-19 19:06:10.950] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 2.
+[2025-11-19 19:06:10.999] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-19 19:06:11.054] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251119190610944.
+[2025-11-19 19:06:11.061] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-19 19:06:11.063] [DEBUG] Truy xuất ngày lập hóa đơn: 11/19/2025.
+[2025-11-19 19:06:11.067] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-19 19:06:11.069] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 2.
+[2025-11-19 19:06:11.072] [DEBUG] Đã tải 2 chi tiết đơn hàng vào ListView.
+[2025-11-19 19:06:11.079] [DEBUG] Đã tính tổng tiền hóa đơn: 85,000.
+[2025-11-19 19:06:11.094] [DEBUG] Tổng tiền hiển thị trên UI: 85,000
+[2025-11-19 19:06:11.096] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-19 19:06:19.474] [DEBUG] txtKhachHangName_Leave được kích hoạt với tên: 'trịnh khánh Huyền'
+[2025-11-19 19:06:19.474] [INFO] Bắt đầu tìm kiếm khách hàng với tên: 'trịnh khánh Huyền'.
+[2025-11-19 19:06:19.489] [INFO] Đã tìm thấy khách hàng: 'Trịnh Khánh Huyền' (Mã: KH20251118135617686).
+[2025-11-19 19:06:21.711] [INFO] Đã tìm thấy và chọn khách hàng 'trịnh khánh Huyền' (Mã: KH20251118135617686).
+[2025-11-19 19:06:21.715] [DEBUG] txtKhachHangName_Leave được kích hoạt với tên: 'trịnh khánh Huyền'
+[2025-11-19 19:06:21.717] [INFO] Bắt đầu tìm kiếm khách hàng với tên: 'trịnh khánh Huyền'.
+[2025-11-19 19:06:21.721] [INFO] Đã tìm thấy khách hàng: 'Trịnh Khánh Huyền' (Mã: KH20251118135617686).
+[2025-11-19 19:06:23.390] [INFO] Đã tìm thấy và chọn khách hàng 'trịnh khánh Huyền' (Mã: KH20251118135617686).
+[2025-11-19 19:06:41.218] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-19 19:06:41.218] [DEBUG] Đã tạo ID đơn hàng mới: DH20251119190641218.
+[2025-11-19 19:06:41.230] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251119190641218, Nhân viên: Trần Thị B (NV002).
+[2025-11-19 19:06:41.233] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 2.
+[2025-11-19 19:06:41.263] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-19 19:06:41.290] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251119190641218.
+[2025-11-19 19:06:41.294] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-19 19:06:41.296] [DEBUG] Truy xuất ngày lập hóa đơn: 11/19/2025.
+[2025-11-19 19:06:41.300] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-19 19:06:41.304] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 2.
+[2025-11-19 19:06:41.306] [DEBUG] Đã tải 2 chi tiết đơn hàng vào ListView.
+[2025-11-19 19:06:41.312] [DEBUG] Đã tính tổng tiền hóa đơn: 85,000.
+[2025-11-19 19:06:41.314] [DEBUG] Tổng tiền hiển thị trên UI: 85,000
+[2025-11-19 19:06:41.322] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-19 19:06:46.134] [DEBUG] txtKhachHangName_Leave được kích hoạt với tên: 'khánh huyền'
+[2025-11-19 19:06:46.138] [INFO] Bắt đầu tìm kiếm khách hàng với tên: 'khánh huyền'.
+[2025-11-19 19:06:46.142] [INFO] Không tìm thấy khách hàng với tên: 'khánh huyền'.
+[2025-11-19 19:06:46.142] [INFO] Khách hàng 'khánh huyền' không tồn tại. Hỏi người dùng có muốn thêm mới.
+[2025-11-19 19:06:48.438] [DEBUG] Thông tin khách hàng đã được xóa trên UI.
+[2025-11-19 19:06:48.442] [INFO] Người dùng từ chối thêm mới khách hàng 'khánh huyền'.
+[2025-11-19 19:06:48.444] [DEBUG] txtKhachHangName_Leave được kích hoạt với tên: ''
+[2025-11-19 19:06:48.446] [DEBUG] Thông tin khách hàng đã được xóa trên UI.
+[2025-11-19 19:06:48.446] [INFO] Tên khách hàng rỗng, thông tin khách hàng đã được xóa.
+[2025-11-19 19:39:05.976] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-19 19:39:06.010] [DEBUG] Đã tạo ID đơn hàng mới: DH20251119193906010.
+[2025-11-19 19:39:06.010] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251119193906010, Nhân viên: Trần Thị B (NV002).
+[2025-11-19 19:39:06.013] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 2.
+[2025-11-19 19:39:06.093] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-19 19:39:06.166] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251119193906010.
+[2025-11-19 19:39:06.172] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-19 19:39:06.174] [DEBUG] Truy xuất ngày lập hóa đơn: 11/19/2025.
+[2025-11-19 19:39:06.177] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-19 19:39:06.181] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 2.
+[2025-11-19 19:39:06.188] [DEBUG] Đã tải 2 chi tiết đơn hàng vào ListView.
+[2025-11-19 19:39:06.220] [DEBUG] Đã tính tổng tiền hóa đơn: 66,000.
+[2025-11-19 19:39:06.220] [DEBUG] Tổng tiền hiển thị trên UI: 66,000
+[2025-11-19 19:39:06.225] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-19 19:41:12.044] [DEBUG] txtKhachHangName_Leave được kích hoạt với tên: ''
+[2025-11-19 19:41:12.053] [DEBUG] Thông tin khách hàng đã được xóa trên UI.
+[2025-11-19 19:41:12.053] [INFO] Tên khách hàng rỗng, thông tin khách hàng đã được xóa.
+[2025-11-19 19:41:12.059] [DEBUG] txtKhachHangName_Leave được kích hoạt với tên: ''
+[2025-11-19 19:41:12.059] [DEBUG] Thông tin khách hàng đã được xóa trên UI.
+[2025-11-19 19:41:12.059] [INFO] Tên khách hàng rỗng, thông tin khách hàng đã được xóa.
+[2025-11-19 21:03:13.193] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-19 21:03:13.197] [DEBUG] Đã tạo ID đơn hàng mới: DH20251119210313197.
+[2025-11-19 21:03:13.197] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251119210313197, Nhân viên: Trần Thị B (NV002).
+[2025-11-19 21:03:13.197] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 2.
+[2025-11-19 21:03:13.229] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-19 21:03:13.260] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251119210313197.
+[2025-11-19 21:03:13.260] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-19 21:03:13.260] [DEBUG] Truy xuất ngày lập hóa đơn: 11/19/2025.
+[2025-11-19 21:03:13.260] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-19 21:03:13.268] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 2.
+[2025-11-19 21:03:13.268] [DEBUG] Đã tải 2 chi tiết đơn hàng vào ListView.
+[2025-11-19 21:03:13.276] [DEBUG] Đã tính tổng tiền hóa đơn: 87,000.
+[2025-11-19 21:03:13.276] [DEBUG] Tổng tiền hiển thị trên UI: 87,000
+[2025-11-19 21:03:13.276] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-19 21:03:14.257] [INFO] Người dùng nhấn nút 'Thanh toán'.
+[2025-11-19 21:03:15.678] [INFO] Người dùng xác nhận thanh toán.
+[2025-11-19 21:03:15.683] [INFO] Bắt đầu ProcessPayment cho khách hàng: '', Hình thức TT: Tiền mặt
+[2025-11-19 21:03:15.686] [DEBUG] Đã tính tổng tiền hóa đơn: 87,000.
+[2025-11-19 21:03:15.687] [INFO] Không có tên khách hàng được cung cấp. Xử lý như khách vãng lai.
+[2025-11-19 21:03:15.690] [DEBUG] Đã tạo ID thanh toán mới: TT20251119210315690.
+[2025-11-19 21:03:15.696] [DEBUG] Đang thêm đơn hàng vào CSDL: Mã='DH20251119210313197', NV='NV002', KH='N/A', Tổng=87,000.
+[2025-11-19 21:03:15.704] [INFO] Đã thêm đơn hàng thành công: Mã='DH20251119210313197'.
+[2025-11-19 21:03:15.705] [DEBUG] Đang thêm chi tiết đơn hàng: HD='DH20251119210313197', Đồ uống='DU002', SL=1, TT=45,000.
+[2025-11-19 21:03:15.709] [DEBUG] Đang thêm chi tiết đơn hàng: HD='DH20251119210313197', Đồ uống='DU006', SL=1, TT=42,000.
+[2025-11-19 21:03:15.709] [INFO] Đã thêm 2 chi tiết đơn hàng cho đơn hàng 'DH20251119210313197'.
+[2025-11-19 21:03:15.711] [DEBUG] Đang thêm thông tin thanh toán: Mã='TT20251119210315690', ĐH='DH20251119210313197', HTTT='Tiền mặt', ST=87,000, NVThu='NV002', Ghi chú=''.
+[2025-11-19 21:03:15.713] [INFO] Bắt đầu thêm thanh toán cho đơn hàng: DH20251119210313197
+[2025-11-19 21:03:15.721] [INFO] Đã thêm thanh toán thành công với mã: TT20251119210315690
+[2025-11-19 21:03:15.723] [INFO] Đã thêm thông tin thanh toán thành công: Mã='TT20251119210315690'.
+[2025-11-19 21:03:15.756] [INFO] Giao dịch thanh toán cho đơn hàng 'DH20251119210313197' đã được COMMIT thành công.
+[2025-11-19 21:03:15.769] [DEBUG] Đã đóng kết nối CSDL sau giao dịch.
+[2025-11-19 21:03:29.486] [INFO] Thanh toán hoàn tất thành công cho hóa đơn: DH20251119210313197
+[2025-11-19 21:03:34.588] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-19 21:03:34.588] [DEBUG] Đã tạo ID đơn hàng mới: DH20251119210334588.
+[2025-11-19 21:03:34.592] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251119210334588, Nhân viên: Trần Thị B (NV002).
+[2025-11-19 21:03:34.597] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 2.
+[2025-11-19 21:03:34.606] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-19 21:03:34.622] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251119210334588.
+[2025-11-19 21:03:34.622] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-19 21:03:34.626] [DEBUG] Truy xuất ngày lập hóa đơn: 11/19/2025.
+[2025-11-19 21:03:34.628] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-19 21:03:34.628] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 2.
+[2025-11-19 21:03:34.631] [DEBUG] Đã tải 2 chi tiết đơn hàng vào ListView.
+[2025-11-19 21:03:34.631] [DEBUG] Đã tính tổng tiền hóa đơn: 72,000.
+[2025-11-19 21:03:34.633] [DEBUG] Tổng tiền hiển thị trên UI: 72,000
+[2025-11-19 21:03:34.633] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-19 21:03:35.846] [INFO] Người dùng nhấn nút 'Thanh toán'.
+[2025-11-19 21:03:37.916] [INFO] Người dùng hủy thanh toán.
+[2025-11-19 21:03:45.431] [DEBUG] txtKhachHangName_Leave được kích hoạt với tên: 'khánh huyền'
+[2025-11-19 21:03:45.433] [INFO] Bắt đầu tìm kiếm khách hàng với tên: 'khánh huyền'.
+[2025-11-19 21:03:45.440] [INFO] Không tìm thấy khách hàng với tên: 'khánh huyền'.
+[2025-11-19 21:03:45.442] [INFO] Khách hàng 'khánh huyền' không tồn tại. Hỏi người dùng có muốn thêm mới.
+[2025-11-19 21:03:47.084] [INFO] Người dùng muốn thêm mới khách hàng: khánh huyền.
+[2025-11-19 21:03:47.086] [INFO] Bắt đầu thêm khách hàng mới: 'khánh huyền'.
+[2025-11-19 21:03:47.088] [DEBUG] Đã tạo ID khách hàng mới: KH20251119210347088.
+[2025-11-19 21:03:47.118] [INFO] Đã thêm mới khách hàng thành công: 'khánh huyền' (Mã: KH20251119210347088).
+[2025-11-19 21:03:47.924] [INFO] Đã thêm mới khách hàng 'khánh huyền'.
+[2025-11-19 21:03:47.928] [DEBUG] txtKhachHangName_Leave được kích hoạt với tên: 'khánh huyền'
+[2025-11-19 21:03:47.933] [INFO] Bắt đầu tìm kiếm khách hàng với tên: 'khánh huyền'.
+[2025-11-19 21:03:47.941] [INFO] Đã tìm thấy khách hàng: 'khánh huyền' (Mã: KH20251119210347088).
+[2025-11-19 21:04:08.546] [INFO] Đã tìm thấy và chọn khách hàng 'khánh huyền' (Mã: KH20251119210347088).
+[2025-11-19 21:10:55.089] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-19 21:10:55.104] [DEBUG] Đã tạo ID đơn hàng mới: DH20251119211055100.
+[2025-11-19 21:10:55.104] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251119211055100, Nhân viên: Trần Thị B (NV002).
+[2025-11-19 21:10:55.106] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 2.
+[2025-11-19 21:10:55.156] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-19 21:10:55.201] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251119211055100.
+[2025-11-19 21:10:55.205] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-19 21:10:55.206] [DEBUG] Truy xuất ngày lập hóa đơn: 11/19/2025.
+[2025-11-19 21:10:55.211] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-19 21:10:55.213] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 2.
+[2025-11-19 21:10:55.216] [DEBUG] Đã tải 2 chi tiết đơn hàng vào ListView.
+[2025-11-19 21:10:55.227] [DEBUG] Đã tính tổng tiền hóa đơn: 94,000.
+[2025-11-19 21:10:55.227] [DEBUG] Tổng tiền hiển thị trên UI: 94,000
+[2025-11-19 21:10:55.233] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-21 12:14:16.309] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-21 12:14:16.321] [DEBUG] Đã tạo ID đơn hàng mới: DH20251121121416321.
+[2025-11-21 12:14:16.323] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251121121416321, Nhân viên: Trần Thị B (NV002).
+[2025-11-21 12:14:16.325] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 0.
+[2025-11-21 12:14:16.362] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-21 12:14:16.408] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251121121416321.
+[2025-11-21 12:14:16.411] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-21 12:14:16.413] [DEBUG] Truy xuất ngày lập hóa đơn: 11/21/2025.
+[2025-11-21 12:14:16.415] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-21 12:14:16.418] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 0.
+[2025-11-21 12:14:16.420] [DEBUG] Đã tải 0 chi tiết đơn hàng vào ListView.
+[2025-11-21 12:14:16.430] [DEBUG] Đã tính tổng tiền hóa đơn: 0.
+[2025-11-21 12:14:16.441] [DEBUG] Tổng tiền hiển thị trên UI: 0
+[2025-11-21 12:14:16.442] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-21 12:14:25.270] [INFO] Người dùng nhấn nút 'Thanh toán'.
+[2025-11-21 12:14:26.400] [INFO] Người dùng hủy thanh toán.
+[2025-11-21 12:16:54.771] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-21 12:16:54.778] [DEBUG] Đã tạo ID đơn hàng mới: DH20251121121654778.
+[2025-11-21 12:16:54.780] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251121121654778, Nhân viên: Trần Thị B (NV002).
+[2025-11-21 12:16:54.780] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 0.
+[2025-11-21 12:16:54.818] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-21 12:16:54.847] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251121121654778.
+[2025-11-21 12:16:54.852] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-21 12:16:54.853] [DEBUG] Truy xuất ngày lập hóa đơn: 11/21/2025.
+[2025-11-21 12:16:54.853] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-21 12:16:54.853] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 0.
+[2025-11-21 12:16:54.860] [DEBUG] Đã tải 0 chi tiết đơn hàng vào ListView.
+[2025-11-21 12:16:54.863] [DEBUG] Đã tính tổng tiền hóa đơn: 0.
+[2025-11-21 12:16:54.863] [DEBUG] Tổng tiền hiển thị trên UI: 0
+[2025-11-21 12:16:54.878] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
+[2025-11-21 12:16:57.021] [INFO] Người dùng nhấn nút 'Thanh toán'.
+[2025-11-21 12:17:13.242] [INFO] Người dùng hủy thanh toán.
+[2025-11-21 12:25:55.804] [INFO] Bắt đầu khởi tạo PaymentBLL.
+[2025-11-21 12:25:55.804] [DEBUG] Đã tạo ID đơn hàng mới: DH20251121122555804.
+[2025-11-21 12:25:55.804] [INFO] PaymentBLL đã được khởi tạo. Mã hóa đơn tạm thời: DH20251121122555804, Nhân viên: Trần Thị B (NV002).
+[2025-11-21 12:25:55.804] [DEBUG] Số lượng chi tiết đơn hàng ban đầu: 1.
+[2025-11-21 12:25:55.856] [INFO] PaymentForm đã được khởi tạo.
+[2025-11-21 12:25:55.884] [DEBUG] Truy xuất mã hóa đơn hiện tại: DH20251121122555804.
+[2025-11-21 12:25:55.892] [DEBUG] Truy xuất tên nhân viên lập hóa đơn: Trần Thị B.
+[2025-11-21 12:25:55.892] [DEBUG] Truy xuất ngày lập hóa đơn: 11/21/2025.
+[2025-11-21 12:25:55.895] [DEBUG] ListView columns for ChiTietHoaDon have been set up.
+[2025-11-21 12:25:55.895] [DEBUG] Truy xuất danh sách chi tiết hóa đơn, số lượng: 1.
+[2025-11-21 12:25:55.899] [DEBUG] Đã tải 1 chi tiết đơn hàng vào ListView.
+[2025-11-21 12:25:55.899] [DEBUG] Đã tính tổng tiền hóa đơn: 45,000.
+[2025-11-21 12:25:55.899] [DEBUG] Tổng tiền hiển thị trên UI: 45,000
+[2025-11-21 12:25:55.915] [INFO] PaymentForm đã tải xong dữ liệu và hiển thị ban đầu.
